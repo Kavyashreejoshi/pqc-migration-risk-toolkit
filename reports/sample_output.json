@@ -1,0 +1,9 @@
+{
+  "file": "auth/login.py",
+  "line": 42,
+  "deprecated": "RSA-2048",
+  "risk_level": "HIGH",
+  "recommended_replacement": "Kyber-768",
+  "migration_effort": "MEDIUM",
+  "nist_reference": "FIPS 203"
+}
